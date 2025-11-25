@@ -1,0 +1,84 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 30px; 
+  flex: 1;
+}
+main {
+  flex: 1;
+}
+.kotak {
+  font-weight: bold;
+  font-size: 18px;
+  padding: 10px 30px;
+  margin-top: 5px;
+  margin: 10px 0px;
+}
+.kotak,
+.footer {
+  background-color: #d9d9d9;
+  padding: 15px 30px;
+  margin: 10px 0px;
+}
+.konten {
+  margin: 10px 0px;
+}
+.konten .row {
+  display: flex;
+  gap: 0;
+}
+.konten .col-kiri {
+  flex: 1;
+}
+.konten .col-kanan {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+}
+.konten .col-kanan .box {
+  flex: 1;
+}
+.box {
+  background-color: #d9d9d9;
+  padding: 15px;
+}
+.box-testimoni {
+  min-height: 450px; 
+}
+.judul {
+  background-color: #fff;
+  font-weight: bold;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+}
+.isi p {
+  margin: 0;
+  font-size: 15px;
+  text-align: justify;
+}
+.footer {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-top: 10px;
+    padding: 10px 10px;
+    margin-bottom: 10px;
+}
+.footer p {
+    margin: 2px 0;
+    font-size: 14px;
+}

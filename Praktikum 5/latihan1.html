@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+            background-color: #570c0c;
+        }
+        .container {
+            background-color: white;
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 0px;
+            box-shadow: 0 0 10px rgba(226, 199, 199, 0.1);
+        }
+        input {
+            width: 80%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 0px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 0px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #a16363;
+        }
+        #hasil {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Kalkulator Sederhana</h2>
+        
+        <input type="number" id="angka1" placeholder="Masukkan angka pertama">
+        <br>
+        <input type="number" id="angka2" placeholder="Masukkan angka kedua">
+        <br>
+
+        <button onclick="tambah()">+</button>
+        <button onclick="kurang()">-</button>
+        <button onclick="kali()">&times;</button>
+        <button onclick="bagi()">&#247;</button>
+
+        <p id="hasil">Hasil akan muncul di sini</p>
+    </div>
+
+    <script>
+        function tambah() {
+            let a = parseFloat(document.getElementById("angka1").value);
+            let b = parseFloat(document.getElementById("angka2").value);
+            let hasil = a + b;
+            document.getElementById("hasil").innerHTML = "Hasil Penjumlahan: " + hasil;
+        }
+
+        function kurang() {
+            let a = parseFloat(document.getElementById("angka1").value);
+            let b = parseFloat(document.getElementById("angka2").value);
+            let hasil = a - b;
+            document.getElementById("hasil").innerHTML = "Hasil Pengurangan: " + hasil;
+        }
+
+        function kali() {
+            let a = parseFloat(document.getElementById("angka1").value);
+            let b = parseFloat(document.getElementById("angka2").value);
+            let hasil = a * b;
+            document.getElementById("hasil").innerHTML = "Hasil Perkalian: " + hasil;
+        }
+
+        function bagi() {
+            let a = parseFloat(document.getElementById("angka1").value);
+            let b = parseFloat(document.getElementById("angka2").value);
+            if (b === 0) {
+                document.getElementById("hasil").innerHTML = "Tidak bisa dibagi dengan nol!";
+            } else {
+                let hasil = a / b;
+                document.getElementById("hasil").innerHTML = "Hasil Pembagian: " + hasil;
+            }
+        }
+    </script>
+
+</body>
+</html>

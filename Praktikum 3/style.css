@@ -1,0 +1,54 @@
+body {
+    padding: 0px;
+    margin: 0px;
+    background: #e1e1e1;
+}
+.header {
+    background: rgba(0, 0, 0, 0.9);
+    padding: 6px 24px;
+    text-align: left;
+    color: white;
+    margin: 0px;
+    letter-spacing: 1px;
+    font: caption;
+    font-size: 24px;
+    text-transform: uppercase;
+}
+.menu {
+    background: teal;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.menu a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+.menu a:hover {
+    background: #006666;
+    transition: 0.3s;
+}
+.video-container {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+.video-container video {
+    width: 100vw;
+    height: auto;
+    border: none;
+    border-radius: 0;
+    display: block
+}
+.content {
+    padding: 0px 24px;
+    text-align: justify;
+    font-size: 20px;
+}
